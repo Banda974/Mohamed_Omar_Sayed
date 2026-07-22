@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mohamed Omar Sayed | Software Engineer</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Portfolio of Mohamed Omar Sayed, a Software Engineer and Flutter Developer passionate about building high-quality, modern, and scalable mobile applications.">
+    <meta name="keywords" content="Mohamed Omar Sayed, Software Engineer, Flutter Developer, Dart, Firebase, Mobile App Development, Clean Architecture">
+    <meta name="author" content="Mohamed Omar Sayed">
+    
+    <!-- Open Graph / Social Media Meta Tags -->
+    <meta property="og:title" content="Mohamed Omar Sayed | Software Engineer">
+    <meta property="og:description" content="Portfolio of Mohamed Omar Sayed, building modern, scalable and responsive mobile applications using Flutter and Firebase.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://mohamedomar.dev">
+    
+    <!-- Twitter Cards -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Mohamed Omar Sayed | Software Engineer">
+    <meta name="twitter:description" content="Software Engineer and Flutter Developer building modern, scalable mobile applications.">
+    
+    <!-- Canonical Tag -->
+    <link rel="canonical" href="https://mohamedomar.dev">
+    
+    <!-- Favicon -->
+    <link rel="icon" href="assets/icons/favicon.ico" type="image/x-icon">
+
+    <!-- Google Fonts: Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Loading Screen -->
+    <div id="preloader" class="preloader">
+        <div class="loader-circle"></div>
+        <div class="loader-text">Loading...</div>
+    </div>
+
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress-container">
+        <div class="scroll-progress-bar" id="scroll-progress-bar"></div>
+    </div>
+
+    <!-- Navigation -->
+    <header class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#home" class="logo" aria-label="Home"><span>M</span>ohamed.</a>
+            
+            <nav class="nav-menu" id="nav-menu" aria-label="Main Navigation">
+                <ul class="nav-list">
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#skills" class="nav-link">Skills</a></li>
+                    <li><a href="#services" class="nav-link">Services</a></li>
+                    <li><a href="#projects" class="nav-link">Projects</a></li>
+                    <li><a href="#experience" class="nav-link">Experience</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+            
+            <div class="nav-actions">
+                <button id="theme-toggle" aria-label="Toggle Dark/Light Mode">
+                    <i class="fa-solid fa-moon"></i>
+                </button>
+                <button id="mobile-menu-toggle" class="mobile-toggle" aria-label="Toggle Mobile Menu" aria-expanded="false">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <!-- Floating Background Shapes -->
+            <div class="hero-bg-shapes">
+                <div class="shape shape-1"></div>
+                <div class="shape shape-2"></div>
+                <div class="shape shape-3"></div>
+            </div>
+            
+            <div class="container hero-container">
+                <div class="hero-content reveal">
+                    <p class="greeting">Hello World, I'm</p>
+                    <h1 class="name">Mohamed Omar Sayed</h1>
+                    <h2 class="title">A <span id="typewriter" class="typewriter-text"></span><span class="cursor"></span></h2>
+                    <p class="tagline">Building modern, scalable and responsive mobile applications using Flutter and Firebase.</p>
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn btn-primary glow-btn">Explore My Work</a>
+                        <a href="assets/resume/Mohamed_Omar_Sayed_CV.pdf" class="btn btn-secondary glow-btn" target="_blank" rel="noopener noreferrer">Download CV</a>
+                    </div>
+                </div>
+                <div class="hero-image reveal">
+                    <img src="assets/img/profile.jpg" alt="Mohamed Omar Sayed" class="profile-img">
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about section">
+            <div class="container">
+                <div class="section-title reveal">
+                    <h2>About <span>Me</span></h2>
+                </div>
+                <div class="about-content glass-card reveal">
+                    <div class="about-text">
+                        <p>Mohamed is a <strong>Software Engineer</strong> and <strong>Flutter Developer</strong> passionate about building high-quality mobile applications.</p>
+                        <p>He enjoys building scalable applications with <strong>Clean Architecture</strong> and modern UI while continuously learning new technologies. With a strong foundation in modern development practices, he focuses on delivering seamless and engaging user experiences.</p>
+                    </div>
+                    <div class="about-highlights">
+                        <div class="highlight-item"><i class="fa-solid fa-code"></i> Flutter & Dart</div>
+                        <div class="highlight-item"><i class="fa-solid fa-database"></i> Firebase & SQLite</div>
+                        <div class="highlight-item"><i class="fa-solid fa-network-wired"></i> REST APIs & Dio</div>
+                        <div class="highlight-item"><i class="fa-solid fa-layer-group"></i> Clean Architecture</div>
+                        <div class="highlight-item"><i class="fa-solid fa-code-branch"></i> Git & GitHub</div>
+                        <div class="highlight-item"><i class="fa-solid fa-mobile-screen"></i> Responsive UI</div>
+                        <div class="highlight-item"><i class="fa-solid fa-cubes"></i> Bloc & Cubit & Provider</div>
+                        <div class="highlight-item"><i class="fa-solid fa-satellite-dish"></i> Postman</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills section">
+            <div class="container">
+                <div class="section-title reveal">
+                    <h2>Technical <span>Skills</span></h2>
+                </div>
+                <div class="skills-grid">
+                    <!-- Skill 1 -->
+                    <div class="skill-card glass-card reveal">
+                        <div class="skill-info">
+                            <span class="skill-name">Flutter</span>
+                            <span class="skill-percent">95%</span>
+                        </div>
+                        <div class="skill-bar"><div class="skill-progress" style="--target-width: 95%;"></div></div>
+                    </div>
+                    <!-- Skill 2 -->
+                    <div class="skill-card glass-card reveal">
+                        <div class="skill-info">
+                            <span class="skill-name">Dart</span>
+                            <span class="skill-percent">90%</span>
+                        </div>
+                        <div class="skill-bar"><div class="skill-progress" style="--target-width: 90%;"></div></div>
+                    </div>
+                    <!-- Skill 3 -->
+                    <div class="skill-card glass-card reveal">
+                        <div class="skill-info">
+                            <span class="skill-name">Firebase</span>
+                            <span class="skill-percent">85%</span>
+                        </div>
+                        <div class="skill-bar"><div class="skill-progress" style="--target-width: 85%;"></div></div>
+                    </div>
+                    <!-- Skill 4 -->
+                    <div class="skill-card glass-card reveal">
+                        <div class="skill-info">
+                            <span class="skill-name">REST API & Dio</span>
+                            <span class="skill-percent">90%</span>
+                        </div>
+                        <div class="skill-bar"><div class="skill-progress" style="--target-width: 90%;"></div></div>
+                    </div>
+                    <!-- Skill 5 -->
+                    <div class="skill-card glass-card reveal">
+                        <div class="skill-info">
+                            <span class="skill-name">Bloc / Cubit</span>
+                            <span class="skill-percent">85%</span>
+                        </div>
+                        <div class="skill-bar"><div class="skill-progress" style="--target-width: 85%;"></div></div>
+                    </div>
+                    <!-- Skill 6 -->
+                    <div class="skill-card glass-card reveal">
+                        <div class="skill-info">
+                            <span class="skill-name">Provider</span>
+                            <span class="skill-percent">80%</span>
+                        </div>
+                        <div class="skill-bar"><div class="skill-progress" style="--target-width: 80%;"></div></div>
+                    </div>
+                    <!-- Skill 7 -->
+                    <div class="skill-card glass-card reveal">
+                        <div class="skill-info">
+                            <span class="skill-name">Git & GitHub</span>
+                            <span class="skill-percent">90%</span>
+                        </div>
+                        <div class="skill-bar"><div class="skill-progress" style="--target-width: 90%;"></div></div>
+                    </div>
+                    <!-- Skill 8 -->
+                    <div class="skill-card glass-card reveal">
+                        <div class="skill-info">
+                            <span class="skill-name">SQLite</span>
+                            <span class="skill-percent">80%</span>
+                        </div>
+                        <div class="skill-bar"><div class="skill-progress" style="--target-width: 80%;"></div></div>
+                    </div>
+                    <!-- Skill 9 -->
+                    <div class="skill-card glass-card reveal">
+                        <div class="skill-info">
+                            <span class="skill-name">Responsive Design</span>
+                            <span class="skill-percent">95%</span>
+                        </div>
+                        <div class="skill-bar"><div class="skill-progress" style="--target-width: 95%;"></div></div>
+                    </div>
+                    <!-- Skill 10 -->
+                    <div class="skill-card glass-card reveal">
+                        <div class="skill-info">
+                            <span class="skill-name">Clean Architecture</span>
+                            <span class="skill-percent">85%</span>
+                        </div>
+                        <div class="skill-bar"><div class="skill-progress" style="--target-width: 85%;"></div></div>
+                    </div>
+                    <!-- Skill 11 -->
+                    <div class="skill-card glass-card reveal">
+                        <div class="skill-info">
+                            <span class="skill-name">Postman</span>
+                            <span class="skill-percent">85%</span>
+                        </div>
+                        <div class="skill-bar"><div class="skill-progress" style="--target-width: 85%;"></div></div>
+                    </div>
+                    <!-- Skill 12 -->
+                    <div class="skill-card glass-card reveal">
+                        <div class="skill-info">
+                            <span class="skill-name">Video Editing & Motion Graphics <span style="font-size: 0.75rem; color: var(--text-muted); font-weight: 400;">(Premiere Pro / After Effects)</span></span>
+                            <span class="skill-percent">90%</span>
+                        </div>
+                        <div class="skill-bar"><div class="skill-progress" style="--target-width: 90%;"></div></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="services section">
+            <div class="container">
+                <div class="section-title reveal">
+                    <h2>My <span>Services</span></h2>
+                </div>
+                <div class="services-grid">
+                    <div class="service-card glass-card reveal hover-shadow">
+                        <div class="service-icon"><i class="fa-solid fa-mobile-screen"></i></div>
+                        <h3>Flutter App Development</h3>
+                        <p>Building high-performance, cross-platform mobile applications with expressive and flexible UI using Flutter.</p>
+                    </div>
+                    <div class="service-card glass-card reveal hover-shadow">
+                        <div class="service-icon"><i class="fa-solid fa-fire"></i></div>
+                        <h3>Firebase Integration</h3>
+                        <p>Seamlessly integrating Firebase Authentication, Firestore, Storage, and Cloud Messaging for robust backend solutions.</p>
+                    </div>
+                    <div class="service-card glass-card reveal hover-shadow">
+                        <div class="service-icon"><i class="fa-solid fa-server"></i></div>
+                        <h3>REST API Integration</h3>
+                        <p>Connecting applications to external services and managing data states efficiently using RESTful architecture and Dio.</p>
+                    </div>
+                    <div class="service-card glass-card reveal hover-shadow">
+                        <div class="service-icon"><i class="fa-solid fa-video"></i></div>
+                        <h3>Video Editing</h3>
+                        <p>Professional video editing and content production to create engaging multimedia experiences.</p>
+                    </div>
+                    <div class="service-card glass-card reveal hover-shadow">
+                        <div class="service-icon"><i class="fa-solid fa-keyboard"></i></div>
+                        <h3>Data Entry</h3>
+                        <p>Accurate and efficient management of data entry operations ensuring data integrity and organization.</p>
+                    </div>
+                    <div class="service-card glass-card reveal hover-shadow">
+                        <div class="service-icon"><i class="fa-solid fa-desktop"></i></div>
+                        <h3>System Monitoring</h3>
+                        <p>Monitoring application performance and managing system workflows to ensure high reliability and uptime.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects section">
+            <div class="container">
+                <div class="section-title reveal">
+                    <h2>Featured <span>Projects</span></h2>
+                </div>
+                <div class="projects-grid">
+                    <!-- Project 1 -->
+                    <div class="project-card glass-card reveal hover-shadow">
+                        <div class="project-content">
+                            <h3>Islami App</h3>
+                            <p class="project-desc">A comprehensive Islamic application.</p>
+                            <div class="project-features">
+                                <strong>Features:</strong>
+                                <ul>
+                                    <li>Firebase Authentication</li>
+                                    <li>Firestore & Firebase Storage</li>
+                                    <li>Favorites functionality</li>
+                                    <li>Clean Architecture</li>
+                                    <li>Responsive UI</li>
+                                </ul>
+                            </div>
+                            <div class="project-tech">
+                                <span>Flutter</span><span>Firebase</span><span>Bloc</span><span>REST API</span>
+                            </div>
+                            <a href="#" class="btn btn-primary glow-btn" aria-label="View Islami App on GitHub"><i class="fa-brands fa-github"></i> View GitHub</a>
+                        </div>
+                    </div>
+
+                    <!-- Project 2 -->
+                    <div class="project-card glass-card reveal hover-shadow">
+                        <div class="project-content">
+                            <h3>Evently App</h3>
+                            <p class="project-desc">A fully-featured event management application.</p>
+                            <div class="project-features">
+                                <strong>Features:</strong>
+                                <ul>
+                                    <li>User Authentication</li>
+                                    <li>Event Categories</li>
+                                    <li>Google Maps Integration</li>
+                                    <li>Firebase Integration</li>
+                                    <li>Responsive UI</li>
+                                </ul>
+                            </div>
+                            <div class="project-tech">
+                                <span>Flutter</span><span>Bloc</span><span>REST APIs</span><span>Firebase</span>
+                            </div>
+                            <a href="#" class="btn btn-primary glow-btn" aria-label="View Evently App on GitHub"><i class="fa-brands fa-github"></i> View GitHub</a>
+                        </div>
+                    </div>
+
+                    <!-- Project 3 -->
+                    <div class="project-card glass-card reveal hover-shadow">
+                        <div class="project-content">
+                            <h3>E-Commerce Marketplace</h3>
+                            <p class="project-desc">A robust marketplace application for online shopping.</p>
+                            <div class="project-features">
+                                <strong>Features:</strong>
+                                <ul>
+                                    <li>Firebase Authentication</li>
+                                    <li>Firestore Data Management</li>
+                                    <li>Firebase Storage</li>
+                                    <li>Favorites System</li>
+                                    <li>Clean Architecture</li>
+                                </ul>
+                            </div>
+                            <div class="project-tech">
+                                <span>Flutter</span><span>Firebase</span><span>Bloc</span><span>REST API</span>
+                            </div>
+                            <a href="#" class="btn btn-primary glow-btn" aria-label="View E-Commerce on GitHub"><i class="fa-brands fa-github"></i> View GitHub</a>
+                        </div>
+                    </div>
+
+                    <!-- Project 4 -->
+                    <div class="project-card glass-card reveal hover-shadow">
+                        <div class="project-content">
+                            <h3>Contact App</h3>
+                            <p class="project-desc">A contacts management application.</p>
+                            <div class="project-features">
+                                <strong>Features:</strong>
+                                <ul>
+                                    <li>Modern UI Design</li>
+                                    <li>Responsive Layout</li>
+                                    <li>Firebase Backend</li>
+                                </ul>
+                            </div>
+                            <div class="project-tech">
+                                <span>Flutter</span><span>Firebase</span><span>Responsive UI</span>
+                            </div>
+                            <a href="#" class="btn btn-primary glow-btn" aria-label="View Contact App on GitHub"><i class="fa-brands fa-github"></i> View GitHub</a>
+                        </div>
+                    </div>
+
+                    <!-- Project 5 -->
+                    <div class="project-card glass-card reveal hover-shadow">
+                        <div class="project-content">
+                            <h3>Movies App</h3>
+                            <p class="project-desc">A movie discovery and browsing application.</p>
+                            <div class="project-features">
+                                <strong>Features:</strong>
+                                <ul>
+                                    <li>Splash Screen & Onboarding</li>
+                                    <li>User Authentication & Password Recovery</li>
+                                    <li>Home, Search & Browse Categories</li>
+                                    <li>Movie Details & User Profile</li>
+                                    <li>Dark Theme & Localization</li>
+                                </ul>
+                            </div>
+                            <div class="project-tech">
+                                <span>Flutter</span><span>Postman</span><span>State Management</span><span>Responsive UI</span>
+                            </div>
+                            <a href="#" class="btn btn-primary glow-btn" aria-label="View Movies App on GitHub"><i class="fa-brands fa-github"></i> View GitHub</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience & Education Section -->
+        <section id="experience" class="experience section">
+            <div class="container">
+                <div class="timeline-container">
+                    
+                    <!-- Experience -->
+                    <div class="timeline-column">
+                        <div class="section-title reveal">
+                            <h2>Work <span>Experience</span></h2>
+                        </div>
+                        <div class="timeline">
+                            <div class="timeline-item reveal">
+                                <div class="timeline-dot"></div>
+                                <div class="timeline-content glass-card hover-shadow">
+                                    <h3>Video Editor</h3>
+                                    <span class="timeline-date">Present</span>
+                                    <p>Editing and producing video content with over 1 year of continuous experience.</p>
+                                </div>
+                            </div>
+                            <div class="timeline-item reveal">
+                                <div class="timeline-dot"></div>
+                                <div class="timeline-content glass-card hover-shadow">
+                                    <h3>Team Member</h3>
+                                    <h4 class="company">Haya Karima Foundation</h4>
+                                    <span class="timeline-date">01/2026 - 06/2026</span>
+                                    <p>Worked and contributed to the foundation's initiatives and community projects for 6 months.</p>
+                                </div>
+                            </div>
+                            <div class="timeline-item reveal">
+                                <div class="timeline-dot"></div>
+                                <div class="timeline-content glass-card hover-shadow">
+                                    <h3>Data Entry Specialist</h3>
+                                    <h4 class="company">Projex</h4>
+                                    <span class="timeline-date">Mar 2024 - Mar 2026</span>
+                                    <p>Managed large-scale databases with 100% accuracy, processing over 1,500 records daily. Performed data validation reducing errors by 98%.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Education & Training -->
+                    <div class="timeline-column">
+                        <div class="section-title reveal">
+                            <h2>Education & <span>Training</span></h2>
+                        </div>
+                        <div class="timeline" id="education-timeline">
+                            <!-- Education items are dynamically injected here via script.js -->
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact section">
+            <div class="container">
+                <div class="section-title reveal">
+                    <h2>Get In <span>Touch</span></h2>
+                </div>
+                <div class="contact-grid">
+                    <a href="mailto:moh20062006a@gmail.com" class="contact-card glass-card reveal hover-shadow" aria-label="Email">
+                        <div class="contact-icon"><i class="fa-solid fa-envelope"></i></div>
+                        <h3>Email</h3>
+                        <p>moh20062006a@gmail.com</p>
+                    </a>
+                    <a href="tel:01040413911" class="contact-card glass-card reveal hover-shadow" aria-label="Phone">
+                        <div class="contact-icon"><i class="fa-solid fa-phone"></i></div>
+                        <h3>Phone</h3>
+                        <p>01040413911</p>
+                    </a>
+                    <div class="contact-card glass-card reveal hover-shadow" aria-label="Location">
+                        <div class="contact-icon"><i class="fa-solid fa-location-dot"></i></div>
+                        <h3>Location</h3>
+                        <p>Cairo, EL-Geza</p>
+                    </div>
+                    <a href="https://linkedin.com/in/mohamed-omar-sayed" target="_blank" rel="noopener noreferrer" class="contact-card glass-card reveal hover-shadow" aria-label="LinkedIn">
+                        <div class="contact-icon"><i class="fa-brands fa-linkedin-in"></i></div>
+                        <h3>LinkedIn</h3>
+                        <p>Connect with me</p>
+                    </a>
+                    <a href="https://github.com/yourgithub" target="_blank" rel="noopener noreferrer" class="contact-card glass-card reveal hover-shadow" aria-label="GitHub">
+                        <div class="contact-icon"><i class="fa-brands fa-github"></i></div>
+                        <h3>GitHub</h3>
+                        <p>View my repositories</p>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-logo"><span>M</span>ohamed.</div>
+            <div class="social-links">
+                <a href="#" aria-label="LinkedIn" class="hover-shadow"><i class="fa-brands fa-linkedin-in"></i></a>
+                <a href="#" aria-label="GitHub" class="hover-shadow"><i class="fa-brands fa-github"></i></a>
+                <a href="#" aria-label="Twitter" class="hover-shadow"><i class="fa-brands fa-twitter"></i></a>
+            </div>
+            <p class="copyright">&copy; 2026 Mohamed Omar Sayed. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <a href="#home" id="back-to-top" class="back-to-top" aria-label="Back to top">
+        <i class="fa-solid fa-arrow-up"></i>
+    </a>
+
+    <!-- Custom Scripts -->
+    <script src="js/script.js"></script>
+</body>
+</html>
